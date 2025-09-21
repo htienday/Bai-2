@@ -1,0 +1,24 @@
+{
+  "name": "my-typescript-project",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^4.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/my-typescript-project.git"
+  },
+  "keywords": [
+    "typescript",
+    "utility",
+    "functions"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
